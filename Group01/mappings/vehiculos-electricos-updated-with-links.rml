@@ -25,7 +25,7 @@
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:codDistrito ;
-        rr:objectMap [ rml:reference "COD_DIS" ; rr:termType rr:Literal ; rr:datatype xsd:integer ]
+        rr:objectMap [ rml:reference "COD_DISTRITO" ; rr:termType rr:Literal ; rr:datatype xsd:integer ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:nombreDistrito ;
@@ -55,7 +55,7 @@
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:codBarrio ;
-        rr:objectMap [ rml:reference "COD_BAR" ; rr:termType rr:Literal ; rr:datatype xsd:integer ]
+        rr:objectMap [ rml:reference "COD_BARRIO" ; rr:termType rr:Literal ; rr:datatype xsd:integer ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:nombreBarrio ;
@@ -111,25 +111,25 @@
         rml:referenceFormulation ql:CSV
     ] ;
     rr:subjectMap [
-        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Ubicacion/{UBICACIÓN}" ;
+        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/Ubicacion/{UBICACION}" ;
         rr:termType rr:IRI ;
         rr:class ns:Ubicacion
     ] ;
     rr:predicateObjectMap [
         rr:predicate rdfs:label ;
-        rr:objectMap [ rml:reference "UBICACIÓN" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
+        rr:objectMap [ rml:reference "UBICACION" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:nombreUbicacion ;
-        rr:objectMap [ rml:reference "UBICACIÓN" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
+        rr:objectMap [ rml:reference "UBICACION" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:emplazamiento ;
-        rr:objectMap [ rml:reference "EMPLAZAMIE" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
+        rr:objectMap [ rml:reference "EMPLAZAMIENTO" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:infoAdicional ;
-        rr:objectMap [ rml:reference "INFO_ADICI" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
+        rr:objectMap [ rml:reference "INFO_ADICIONAL" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:puntoX ;
@@ -159,29 +159,29 @@
         rml:referenceFormulation ql:CSV
     ] ;
     rr:subjectMap [
-        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/PuntoRecarga/{UBICACIÓN}" ;
+        rr:template "http://madrid-recarga.linkeddata.es/group06/resource/PuntoRecarga/{UBICACION}" ;
         rr:termType rr:IRI ;
         rr:class ns:PuntoRecarga
     ] ;
     rr:predicateObjectMap [
         rr:predicate rdfs:label ;
-        rr:objectMap [ rml:reference "UBICACIÓN" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
+        rr:objectMap [ rml:reference "UBICACION" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:numeroEquipo ;
-        rr:objectMap [ rml:reference "Nº_EQUIPO" ; rr:termType rr:Literal ; rr:datatype xsd:integer ]
+        rr:objectMap [ rml:reference "NUM_EQUIPOS" ; rr:termType rr:Literal ; rr:datatype xsd:integer ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:caracteristicas ;
-        rr:objectMap [ rml:reference "CARACTERÍ" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
+        rr:objectMap [ rml:reference "CARACTERISTICAS" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate ns:tieneUbicacion ;
         rr:objectMap [
             rr:parentTriplesMap <#TriplesMapUbicacion> ;
             rr:joinCondition [
-                rr:child "UBICACIÓN" ;
-                rr:parent "UBICACIÓN"
+                rr:child "UBICACION" ;
+                rr:parent "UBICACION"
             ]
         ]
     ] ;

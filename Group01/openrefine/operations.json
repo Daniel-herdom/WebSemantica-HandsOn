@@ -219,7 +219,7 @@
       {
         "from": [
           "50 kW 2 conectores CC (CCS/Chademo) y 1 conector AC modo 2 Mennekes",
-          "50 kW 2 conectores CC (CCS/Chademo) y 1 conector AC modo 2 Mennekes",
+          "50 kW 2 conectores CC (CCS/Chademo) y 1 conector AC modo 2 Mennekes",
           "50 KW 2 conectores CC (CCS/Chademo) y 1 conector AC modo 2 Mennekes"
         ],
         "fromBlank": false,
@@ -1347,7 +1347,7 @@
     "edits": [
       {
         "from": [
-          "4 equipos 400 kW, 4 equipos 200 kW, 4 equipos 50 kW 2 conectores CC (CCS/Chademo) y 1 conector AC modo 2 Mennekes"
+          "4 equipos 400 kW, 4 equipos 200 kW, 4 equipos 50 kW 2 conectores CC (CCS/Chademo) y 1 conector AC modo 2 Mennekes"
         ],
         "fromBlank": false,
         "fromError": false,
@@ -1635,5 +1635,47 @@
       }
     ],
     "description": "Editar celdas en masa en columna UBICACIÓN"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "COD_DIS",
+    "newColumnName": "COD_DISTRITO",
+    "description": "Renombrar la columna COD_DIS como COD_DISTRITO"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "COD_BAR",
+    "newColumnName": "COD_BARRIO",
+    "description": "Renombrar la columna COD_BAR como COD_BARRIO"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "UBICACIÓN",
+    "newColumnName": "UBICACION",
+    "description": "Renombrar la columna UBICACIÓN como UBICACION"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "EMPLAZAMIE",
+    "newColumnName": "EMPLAZAMIENTO",
+    "description": "Renombrar la columna EMPLAZAMIE como EMPLAZAMIENTO"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "INFO_ADICI",
+    "newColumnName": "INFO_ADICIONAL",
+    "description": "Renombrar la columna INFO_ADICI como INFO_ADICIONAL"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Nº_EQUIPO",
+    "newColumnName": "NUM_EQUIPOS",
+    "description": "Renombrar la columna Nº_EQUIPO como NUM_EQUIPOS"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "CARACTERÍ",
+    "newColumnName": "CARACTERISTICAS",
+    "description": "Renombrar la columna CARACTERÍ como CARACTERISTICAS"
   }
 ]
